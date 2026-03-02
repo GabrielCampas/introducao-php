@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teste de formulario com php</title>
+    <style>
+        button{
+            background-color: rgb(143, 243, 143);
+            padding: 10px 20px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <form action="formularioteste.php" method="get">
+        <h1>Teste de Formulário com PHP</h1>
+       <label for="nome">Nome:</label><input type="text" name="nome"> <br><br>
+
+       <label for="cpf">CPF:</label> <input type="text" name="cpf" id="cpf"> <br><br>
+
+       <label for="datanasc">Data de Nascimento:</label> <input type="date" name="datanasc" id="datanasc"> <br><br>
+
+       <label for="generos">Gênero:</label> 
+
+       <label for="generomasc">Masculino</label><input type="radio" name="genero">
+       <label for="generofem">Feminino</label><input type="radio" name="genero"> <br><br>
+
+       <label for="profissao">Profissão:</label> <select name="profissao">
+        <option value="0"></option>
+        <option value="1">Médico</option>
+        <option value="2">Professor</option>
+        <option value="3">Dentista</option> 
+        </select>
+        <br><br>
+        <label for="lazer">Lazer:</label> <br> 
+        Ler<input type="checkbox" name="lazerler"> <br>
+        Jogar<input type="checkbox" name="lazerjogar"> <br>
+        Viajar<input type="checkbox" name="lazerviajar"> <br>
+        Outro<input type="checkbox" name="lazeroutro"> <br>
+
+        <br>
+        <label for="observacao">Observação:</label> <br>
+        <textarea name="observacao" cols="30" rows="5"></textarea>
+        <br>
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+    
+</body>
+</html>
